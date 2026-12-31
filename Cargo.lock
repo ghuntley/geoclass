@@ -725,7 +725,7 @@ dependencies = [
  "futures",
  "hegeltest",
  "http",
- "lru",
+ "lru 0.19.3",
  "ratatui",
  "reqwest",
  "rusqlite",
@@ -1316,6 +1316,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "lru"
+version = "0.19.3"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "a73e2c2d89a95379363dcc3c623d9775d3b198f7c381291b665d6976a3828b8a"
+dependencies = [
+ "hashbrown 0.17.1",
+]
+
+[[package]]
 name = "lru-slab"
 version = "0.1.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1664,7 +1673,7 @@ dependencies = [
  "hashbrown 0.17.1",
  "itertools",
  "kasuari",
- "lru",
+ "lru 0.18.5",
  "palette",
  "serde",
  "strum",
